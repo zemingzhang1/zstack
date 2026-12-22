@@ -1,0 +1,2 @@
+# Keep LF on Windows: with CRLF the pipeline skill passes the 10,000-character limit for startup hooks.
+* text=auto eol=lf
