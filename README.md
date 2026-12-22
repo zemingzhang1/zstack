@@ -17,8 +17,8 @@ Inside Claude Code:
 /plugin install zstack@zemingzhang1
 ```
 
-Then start a new session. To add the tools the pipeline uses, run `/zstack:setup`. It shows you the plan
-and asks before it installs anything.
+Then start a new session. zstack adds [its dashboard](#good-to-know) in the background. To add the tools the
+pipeline uses, run `/zstack:setup`. It shows you the plan and asks before it installs anything.
 
 ## What you get
 
@@ -29,7 +29,7 @@ and asks before it installs anything.
 | `threads` | Uses subagents by default and a real thread per piece for bigger jobs, with the main thread as orchestrator |
 | `/zstack:repo-bootstrap` | Adds the `docs/` and `tickets/` layout and code indexes to a repository |
 | `/zstack:setup` | Installs the other tools from their official sources |
-| `/zstack:dashboard` | Installs a local dashboard of your threads and subagents, then offers to open it at the start of every new thread |
+| `/zstack:dashboard` | Repairs, turns off or removes the local dashboard of your threads and subagents |
 
 ## How it splits up bigger jobs
 
@@ -51,9 +51,13 @@ Claude desktop app; elsewhere it uses subagents.
   run `/plugin disable zstack@zemingzhang1`.
 - **It is careful by design.** The pipeline tells Claude to stay read-only on production, never contact customers,
   and keep personal data out of files. These are instructions, not a security control.
-- **The dashboard is optional.** Nothing starts until you run `/zstack:dashboard`. After
-  that, each new thread asks whether to open it. The Claude desktop app shows it beside the chat; other apps show it their own way or give you the link. It runs on your computer
-  only and shows Claude Code threads.
+- **It installs a dashboard.** Your first new thread after installing zstack downloads
+  [CCAM](https://github.com/hoangsonww/Claude-Code-Agent-Monitor), by Son Nguyen, in the background. It takes a
+  few minutes and needs Git and Node.js 22.22 or newer. After that, each new thread asks whether to open it.
+  It runs on your computer only, shows Claude Code threads, and keeps a copy of your chat history in
+  `~/.zstack/dashboard`.
+- **You can say no to the dashboard.** Set the environment variable `ZSTACK_DASHBOARD=off` before you install
+  zstack, or run `/zstack:dashboard` later to turn it off or remove it.
 
 ## Licence
 

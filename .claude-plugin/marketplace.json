@@ -8,7 +8,7 @@
     {
       "name": "zstack",
       "source": "./",
-      "description": "One pipeline for features and support tickets, a radio-style way of reporting, and guided setup for the open-source tools it builds on."
+      "description": "One pipeline for features and support tickets, a radio-style way of reporting, guided setup for the open-source tools it builds on, and a local agent dashboard that it installs on first use."
     }
   ]
 }
