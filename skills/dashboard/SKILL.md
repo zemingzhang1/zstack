@@ -1,6 +1,6 @@
 ---
 name: dashboard
-description: Install, stop or remove the local agent dashboard (CCAM) that zstack shows at the start of every new thread. Use only when the user asks for the dashboard or runs /zstack:dashboard.
+description: Install, stop or remove the local agent dashboard (CCAM) that zstack offers at the start of every new thread. Use only when the user asks for the dashboard or runs /zstack:dashboard.
 disable-model-invocation: true
 ---
 
@@ -10,8 +10,8 @@ The dashboard is [CCAM](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)
 It reads the Claude Code history on this computer and shows every thread, its subagents and its steps.
 zstack does not include it: this skill installs it from the author's repository.
 
-Once it is installed, zstack's startup hook starts it when it is off and asks the agent to show it in
-the first reply of each new thread. Until then the hook does nothing.
+Once it is installed, zstack's startup hook starts it when it is off, and the agent asks in
+the first reply of each new thread whether to open it. Until then the hook does nothing.
 
 ## Before installing, tell the user
 - It listens on this computer only (`127.0.0.1:4820`) and keeps a copy of their chat history in

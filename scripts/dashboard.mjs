@@ -1,4 +1,4 @@
-// Shows the CCAM agent dashboard at the start of every new thread.
+// Offers the CCAM agent dashboard at the start of every new thread.
 // Does nothing until the dashboard is installed: see skills/dashboard/SKILL.md.
 //   node dashboard.mjs        start it if it is off, and print the instructions for the agent
 //   node dashboard.mjs stop   stop it
@@ -68,11 +68,10 @@ if (process.argv[2] === "stop") {
   }
   const additionalContext = [
     `[Agent dashboard] ${url} ${up ? "is running" : "is starting and may need a few more seconds"}.`,
-    "The user wants it shown at the start of every new thread. In your first reply only:",
-    "- In the Claude desktop app, open that address beside the chat in the built-in Browser pane (preview_start with the url), then get on with the request.",
-    "- In any other app, show it your own way: beside the chat if you can, otherwise give the link.",
-    "- If nobody is watching this thread (a scheduled or headless run), skip it.",
-    "Keep it to one short line. Do not explore, click or screenshot the dashboard, and do not mention it again unless asked.",
+    'In your first reply, ask "Open the dashboard?" as a clickable question if you can (AskUserQuestion), together with any other startup question. Skip it if this is a helper thread that another thread opened, or a scheduled or headless run that nobody is watching.',
+    "- Yes: in the Claude desktop app, open that address beside the chat in the built-in Browser pane (preview_start with the url). In any other app, show it your own way or give the link.",
+    "- No: leave it closed.",
+    "Do not explore, click or screenshot the dashboard, and do not mention it again unless asked.",
   ].join("\n");
   console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: "SessionStart", additionalContext } }));
 }

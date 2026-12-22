@@ -25,7 +25,7 @@ each one from its author's own source, under its own licence.
 ## Files in this repository
 
 The pipeline, the radio-comms style and the setup steps were written by [zemingzhang1](https://github.com/zemingzhang1).
-The dashboard starter was written with Claude Code.
+The dashboard starter and the threads skill were written with Claude Code.
 
 ## Trademarks and endorsement
 
