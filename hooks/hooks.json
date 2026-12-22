@@ -7,6 +7,17 @@
           { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/pipeline/SKILL.md\"" },
           { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/radio-comms/SKILL.md\"" }
         ]
+      },
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v node >/dev/null 2>&1; then node \"${CLAUDE_PLUGIN_ROOT}/scripts/dashboard.mjs\"; fi",
+            "shell": "bash",
+            "timeout": 15
+          }
+        ]
       }
     ]
   }

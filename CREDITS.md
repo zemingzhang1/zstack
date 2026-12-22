@@ -17,13 +17,15 @@ If you like this plugin, please star and support their projects.
 | [Serena](https://github.com/oraios/serena) | Oraios AI | Finding and editing code by symbol | GPL-3.0-or-later (its SolidLSP part is MIT) |
 | [CodeGraph](https://github.com/colbymchenry/codegraph) | Colby Mchenry | Exploring how code fits together | MIT |
 | [code-review-graph](https://github.com/tirth8205/code-review-graph) | Tirth Kanani | Finding what a change affects | MIT |
+| [Claude Code Agent Monitor (CCAM)](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Son Nguyen | The optional dashboard | MIT |
 
-zstack does not include or redistribute any of these projects. The setup skill installs each one
-from its author's own source, under its own licence.
+zstack does not include or redistribute any of these projects. The setup and dashboard skills install
+each one from its author's own source, under its own licence.
 
 ## Files in this repository
 
 The pipeline, the radio-comms style and the setup steps were written by [zemingzhang1](https://github.com/zemingzhang1).
+The dashboard starter was written with Claude Code.
 
 ## Trademarks and endorsement
 

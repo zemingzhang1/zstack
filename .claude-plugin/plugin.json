@@ -1,7 +1,7 @@
 {
   "name": "zstack",
   "displayName": "zstack",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "One pipeline for features and support tickets, a radio-style way of reporting, and guided setup for the open-source tools it builds on.",
   "author": {
     "name": "zemingzhang1",
@@ -13,6 +13,7 @@
     "workflow",
     "tickets",
     "support",
+    "dashboard",
     "skills"
   ],
   "homepage": "https://github.com/zemingzhang1/zstack",

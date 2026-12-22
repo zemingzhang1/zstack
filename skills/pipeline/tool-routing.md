@@ -14,4 +14,5 @@
 | Many files / many hypotheses | Dynamic workflow (`ultracode:`) |
 | QA and release | gstack |
 | Save the lesson | `/ce-compound` → `docs/solutions/` |
+| See every thread and subagent | `/zstack:dashboard` |
 | How we do things here | `docs/knowledge/` |

@@ -6,7 +6,7 @@ A Claude Code plugin that runs every task, feature or support ticket, through on
 Plan → Challenge → Build → Review → Ship → Learn
 ```
 
-It is built on top of ten open-source projects by other people. **See [CREDITS.md](CREDITS.md).**
+It is built on top of eleven open-source projects by other people. **See [CREDITS.md](CREDITS.md).**
 
 ## Install
 
@@ -28,6 +28,7 @@ and asks before it installs anything.
 | `radio-comms` | Short, fixed-format status reports, and a readback before anything that changes state |
 | `/zstack:repo-bootstrap` | Adds the `docs/` and `tickets/` layout and code indexes to a repository |
 | `/zstack:setup` | Installs the other tools from their official sources |
+| `/zstack:dashboard` | Installs a local dashboard of your threads and subagents, then shows it at the start of every new thread |
 
 ## Good to know
 
@@ -35,6 +36,9 @@ and asks before it installs anything.
   run `/plugin disable zstack@zemingzhang1`.
 - **It is careful by design.** The pipeline tells Claude to stay read-only on production, never contact customers,
   and keep personal data out of files. These are instructions, not a security control.
+- **The dashboard is optional.** Nothing starts until you run `/zstack:dashboard`. In the Claude desktop app
+  it opens beside the chat; other apps show it their own way or give you the link. It runs on your computer
+  only and shows Claude Code threads.
 
 ## Licence
 

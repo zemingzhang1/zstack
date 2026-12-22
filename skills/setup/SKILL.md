@@ -59,6 +59,9 @@ every active SessionStart hook for the user. Expect Superpowers and zstack.
 Tell the user that some of these tools send usage data by default, and offer to turn it off using
 each tool's README. For OpenSpec: `openspec config set telemetry.enabled false`.
 
-## 7. Report
+## 7. Dashboard (optional)
+Offer the agent dashboard. If the user wants it, ask them to run `/zstack:dashboard`.
+
+## 8. Report
 Restart Claude Code, then run `claude plugin list` and `claude mcp list`. Print one line per tool:
 installed, already there, skipped, or failed with the exact error.
