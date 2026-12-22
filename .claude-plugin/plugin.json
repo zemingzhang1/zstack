@@ -1,0 +1,20 @@
+{
+  "name": "zstack",
+  "displayName": "zstack",
+  "version": "0.1.0",
+  "description": "One pipeline for features and support tickets, a radio-style way of reporting, and guided setup for the open-source tools it builds on.",
+  "author": {
+    "name": "zemingzhang1",
+    "url": "https://github.com/zemingzhang1"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pipeline",
+    "workflow",
+    "tickets",
+    "support",
+    "skills"
+  ],
+  "homepage": "https://github.com/zemingzhang1/zstack",
+  "repository": "https://github.com/zemingzhang1/zstack"
+}

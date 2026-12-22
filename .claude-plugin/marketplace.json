@@ -1,0 +1,14 @@
+{
+  "name": "zemingzhang1",
+  "description": "Claude Code plugins by zemingzhang1.",
+  "owner": {
+    "name": "zemingzhang1"
+  },
+  "plugins": [
+    {
+      "name": "zstack",
+      "source": "./",
+      "description": "One pipeline for features and support tickets, a radio-style way of reporting, and guided setup for the open-source tools it builds on."
+    }
+  ]
+}

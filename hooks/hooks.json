@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/pipeline/SKILL.md\"" },
+          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/radio-comms/SKILL.md\"" }
+        ]
+      }
+    ]
+  }
+}
