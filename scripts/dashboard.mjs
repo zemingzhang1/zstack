@@ -14,7 +14,6 @@ const commit = "d0af34a68472921bd7e1689a67d2e2a1702800aa"; // the version zstack
 const home = process.env.ZSTACK_DASHBOARD_HOME || join(process.env.ZSTACK_HOME || join(homedir(), ".zstack"), "dashboard");
 const port = process.env.ZSTACK_DASHBOARD_PORT || "4820";
 const app = join(home, "ccam");
-const pidFile = join(home, "server.pid");
 const lockFile = join(home, "installing");
 const offFile = join(home, "off");
 const installLog = join(home, "install.log");
@@ -51,14 +50,25 @@ function start() {
     },
   });
   child.unref();
-  if (child.pid) writeFileSync(pidFile, String(child.pid));
+}
+
+function listeningPid() {
+  const windows = process.platform === "win32";
+  const [file, args] = windows ? ["netstat", ["-ano", "-p", "TCP"]] : ["lsof", ["-nP", "-t", `-iTCP:${port}`, "-sTCP:LISTEN"]];
+  const { stdout } = spawnSync(file, args, { encoding: "utf8", windowsHide: true });
+  if (!windows) return stdout?.trim().split("\n")[0];
+  const line = stdout?.split("\n").find((l) => l.includes(`127.0.0.1:${port} `) && l.includes("LISTENING"));
+  return line?.trim().split(/\s+/).pop();
 }
 
 async function stop() {
   if (!(await isUp())) return "The dashboard is not running.";
-  if (!existsSync(pidFile)) return "The dashboard was not started by zstack. Left alone.";
-  process.kill(Number(readFileSync(pidFile, "utf8")));
-  rmSync(pidFile);
+  const pid = listeningPid();
+  // Only stop a process that this copy of CCAM registered as its own.
+  if (!pid || !existsSync(join(home, "data", ".agent-dashboard-owners", `${pid}.json`))) {
+    return `The dashboard on port ${port} was not started by zstack. Left alone.`;
+  }
+  process.kill(Number(pid));
   return "Dashboard stopped. The next new thread starts it again.";
 }
 

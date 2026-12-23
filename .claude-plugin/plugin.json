@@ -1,7 +1,7 @@
 {
   "name": "zstack",
   "displayName": "zstack",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "One pipeline for features and support tickets, a radio-style way of reporting, and the open-source tools it builds on. Installing it also installs those tools: Superpowers, Matt Pocock's skills, pstack, Compound Engineering, BMad Method, gstack, OpenSpec, Serena, CodeGraph, code-review-graph, Bun, uv and the CCAM agent dashboard, which keeps a local copy of your chat history.",
   "author": {
     "name": "zemingzhang1",
