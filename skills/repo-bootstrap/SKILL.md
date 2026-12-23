@@ -57,7 +57,7 @@ Check that each command exists first. If one is missing, report it and go on to 
 | Serena | `serena project create`, then `serena project index` | `.serena/project.yml` exists |
 
 - Skip `serena project create` if `.serena/project.yml` exists.
-- If `serena` is not on PATH, run it as `~/.local/bin/serena`, where `uv tool install` puts it.
+- `serena`, `codegraph`, `code-review-graph` and `openspec` come with zstack and run by name while it is enabled.
 - Do not run `code-review-graph install` or `codegraph install` here. Both rewrite agent
   configuration, and their MCP servers are already registered at user scope.
 - Serena is registered with `--project-from-cwd`, so it activates the project when a session

@@ -18,14 +18,16 @@ If you like this plugin, please star and support their projects.
 | [CodeGraph](https://github.com/colbymchenry/codegraph) | Colby Mchenry | Exploring how code fits together | MIT |
 | [code-review-graph](https://github.com/tirth8205/code-review-graph) | Tirth Kanani | Finding what a change affects | MIT |
 | [Claude Code Agent Monitor (CCAM)](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Son Nguyen | The dashboard | MIT |
+| [Bun](https://github.com/oven-sh/bun) | Oven | Runs gstack | MIT |
+| [uv](https://github.com/astral-sh/uv) | Astral | Installs Serena and code-review-graph, with a private Python | MIT or Apache-2.0 |
 
-zstack does not include or redistribute any of these projects. The setup skill and the dashboard starter
-install each one from its author's own source, under its own licence.
+zstack does not include or redistribute any of these projects. Installing zstack fetches each one from
+its author's own source, under its own licence.
 
 ## Files in this repository
 
 The pipeline, the radio-comms style and the setup steps were written by [zemingzhang1](https://github.com/zemingzhang1).
-The dashboard starter and the threads skill were written with Claude Code.
+The installer, the dashboard starter and the threads skill were written with Claude Code.
 
 ## Trademarks and endorsement
 

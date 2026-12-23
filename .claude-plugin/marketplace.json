@@ -1,6 +1,6 @@
 {
   "name": "zemingzhang1",
-  "description": "Claude Code plugins by zemingzhang1.",
+  "description": "zstack by zemingzhang1, and the plugins by other people that it depends on, each fetched from its author's own repository.",
   "owner": {
     "name": "zemingzhang1"
   },
@@ -8,7 +8,94 @@
     {
       "name": "zstack",
       "source": "./",
-      "description": "One pipeline for features and support tickets, a radio-style way of reporting, guided setup for the open-source tools it builds on, and a local agent dashboard that it installs on first use."
+      "description": "One pipeline for features and support tickets, a radio-style way of reporting, and the open-source tools it builds on. Installing it also installs those tools: Superpowers, Matt Pocock's skills, pstack, Compound Engineering, BMad Method, gstack, OpenSpec, Serena, CodeGraph, code-review-graph, Bun, uv and the CCAM agent dashboard, which keeps a local copy of your chat history."
+    },
+    {
+      "name": "superpowers",
+      "description": "Skill routing, systematic debugging and test-driven development.",
+      "author": {
+        "name": "Jesse Vincent"
+      },
+      "homepage": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "description": "Matt Pocock's skills, including \"grill me\".",
+      "author": {
+        "name": "Matt Pocock"
+      },
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mattpocock/skills.git",
+        "sha": "49dd158d1076134a641b33efb035946536778336"
+      }
+    },
+    {
+      "name": "pstack",
+      "description": "Adversarial review, competing solutions and code explanations.",
+      "author": {
+        "name": "Lauren Tan"
+      },
+      "homepage": "https://github.com/cursor/plugins",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "harness/pstack/claude-code",
+        "sha": "6e5454d3122958dd6a90e7299668a37cf2440ec3"
+      }
+    },
+    {
+      "name": "compound-engineering",
+      "description": "Saves the lesson after each task.",
+      "author": {
+        "name": "Kieran Klaassen and Trevin Chow"
+      },
+      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EveryInc/compound-engineering-plugin.git",
+        "sha": "0f34f50bb6353d0f880ab84d94e88ef4691e6536"
+      }
+    },
+    {
+      "name": "bmad-core-tools",
+      "description": "BMad's shared tools.",
+      "author": {
+        "name": "Brian (BMad) Madison"
+      },
+      "homepage": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bmad-code-org/bmad-plugins.git",
+        "path": "plugins/core-tools",
+        "sha": "5017d550e88fd046e4401d56c9d8aaa18967eec3"
+      }
+    },
+    {
+      "name": "bmad-method",
+      "description": "Specs and planning for large new projects.",
+      "author": {
+        "name": "Brian (BMad) Madison"
+      },
+      "homepage": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bmad-code-org/bmad-plugins.git",
+        "path": "plugins/method",
+        "sha": "5017d550e88fd046e4401d56c9d8aaa18967eec3"
+      }
     }
   ]
 }

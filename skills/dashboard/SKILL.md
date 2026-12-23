@@ -24,7 +24,7 @@ reply of each new thread whether to open it.
 
 ## Install or repair
 Needs `git` and Node.js 22.22 or later. This installs it if it is missing, starts it, and turns it back on
-after `off`. It takes a few minutes and writes `~/.zstack/dashboard/install.log`:
+after `off`. It takes about a minute and writes `~/.zstack/dashboard/install.log`:
 
 `node "${CLAUDE_PLUGIN_ROOT}/scripts/dashboard.mjs" install`
 

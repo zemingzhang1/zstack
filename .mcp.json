@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "serena": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/tools.mjs", "run", "serena", "start-mcp-server", "--context", "claude-code", "--project-from-cwd", "--open-web-dashboard", "False"]
+    },
+    "codegraph": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/tools.mjs", "run", "codegraph", "serve", "--mcp"]
+    },
+    "code-review-graph": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/tools.mjs", "run", "code-review-graph", "serve"]
+    }
+  }
+}

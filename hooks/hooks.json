@@ -4,9 +4,18 @@
       {
         "matcher": "startup|clear|compact",
         "hooks": [
-          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/pipeline/SKILL.md\"" },
-          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/radio-comms/SKILL.md\"" },
-          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/threads/SKILL.md\"" }
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/pipeline/SKILL.md\""
+          },
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/radio-comms/SKILL.md\""
+          },
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/skills/threads/SKILL.md\""
+          }
         ]
       },
       {
@@ -14,9 +23,27 @@
         "hooks": [
           {
             "type": "command",
+            "command": "if command -v node >/dev/null 2>&1; then node \"${CLAUDE_PLUGIN_ROOT}/scripts/tools.mjs\"; else echo \"[zstack setup] zstack cannot install its tools because Node.js is missing. In your first reply, tell the user this in one line: install Node.js 22.22 or newer from https://nodejs.org, then start a new conversation.\"; fi",
+            "shell": "bash",
+            "timeout": 15
+          },
+          {
+            "type": "command",
             "command": "if command -v node >/dev/null 2>&1; then node \"${CLAUDE_PLUGIN_ROOT}/scripts/dashboard.mjs\"; fi",
             "shell": "bash",
             "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f \"${ZSTACK_HOME:-$HOME/.zstack}/report-ready\" ]; then node \"${CLAUDE_PLUGIN_ROOT}/scripts/tools.mjs\" report; fi",
+            "shell": "bash",
+            "timeout": 10
           }
         ]
       }
